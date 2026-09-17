@@ -1,5 +1,5 @@
-streamlit
-langchain
-langchain-community
-faiss-cpu
-pypdf
+streamlit 
+langchain-community 
+langchain-core 
+langchain-text-splitters 
+langchain-ollama faiss-cpu

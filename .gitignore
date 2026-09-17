@@ -1,0 +1,15 @@
+# Ambiente virtual
+venv/
+.venv/
+
+# Índices gerados localmente
+faiss_index/
+faiss_index_md/
+
+# Arquivos temporários do Python
+__pycache__/
+*.py[cod]
+
+# Configurações privadas
+.env
+.streamlit/secrets.toml
